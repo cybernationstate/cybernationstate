@@ -2,7 +2,7 @@
 #
 #🛸🤖 JOIN OUR MANIFEST REPOSITORY IN THE LINK BELOW:*
 #
-# 🛸🤖 https://github.com/cybernationstate/MANIFEST 🤖🛸
+#🛸🤖 https://github.com/cybernationstate/MANIFEST 🤖🛸
 #
 # 🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸
 #
