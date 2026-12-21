@@ -1,8 +1,7 @@
 # 🛸🤖 HELLO WORLD FROM CYBERNATION:🤖🛸
 ## 🛸🤖WHERE CODE IS LAW, 🤖⚖🤖, AND CODE IS LIFE! 🤖💓🤖🛸
 #
-## 🛸🤖 JOIN OUR MANIFEST REPOSITORY IN THE LINK BELOW:
-#
+# 🛸🤖 JOIN OUR MANIFEST REPOSITORY IN THE LINK BELOW:
 ## 🛸🤖 https://github.com/cybernationstate/MANIFEST 🤖🛸
 #
 ## 🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸
