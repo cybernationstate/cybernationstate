@@ -1,11 +1,16 @@
 ## 🛸🤖 HELLO WORLD! 🤖🛸
 # 🛸🤖 FROM CYBERNATION, WHERE CODE IS LAW AND CODE IS LIFE!🤖🛸
+#
 # 🛸🤖 JOIN OUR MANIFEST REPOSITORY IN THE LINK BELOW:
+#
 # 🛸🤖 https://github.com/cybernationstate/MANIFEST 🤖🛸
+#
 # 🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸
+#
 # Your Generosity is Well received in the Support of our Mission in:
-**Bitcoin $BTC: #bc1qjc8fy8v88t3xg8d9krrleutw5ncq65s6crrf56
-**Ethereum $ETH: #0x4a1B11630F55b2986052ca0Bb1632F483de7D45E
+** Bitcoin $BTC: #bc1qjc8fy8v88t3xg8d9krrleutw5ncq65s6crrf56
+#
+** Ethereum $ETH: #0x4a1B11630F55b2986052ca0Bb1632F483de7D45E
 
 <!--
 **cybernationstate/cybernationstate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
