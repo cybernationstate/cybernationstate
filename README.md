@@ -1,6 +1,6 @@
 ## 🛸🤖 HELLO WORLD! 🤖🛸
-🛸🤖 https://github.com/cybernationstate/MANIFEST 🤖🛸
-🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸
+# 🛸🤖 https://github.com/cybernationstate/MANIFEST 🤖🛸
+# 🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸
 
 <!--
 **cybernationstate/cybernationstate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
