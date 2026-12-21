@@ -8,11 +8,10 @@
 #
 ## Your Generosity is Well received in the Support of our Mission in:
 **Bitcoin $BTC: #bc1qjc8fy8v88t3xg8d9krrleutw5ncq65s6crrf56**
-![BitCoin Address](https://github.com/cybernationstate/cybernationstate/blob/main/donations/BitCoin_Address_bc1qjc8fy8v88t3xg8d9krrleutw5ncq65s6crrf56.png)
-##
-![Ethereum Address](https://github.com/cybernationstate/cybernationstate/blob/main/donations/Ethereum_Address_0x4a1B11630F55b2986052ca0Bb1632F483de7D45E.png)
 **Ethereum $ETH: #0x4a1B11630F55b2986052ca0Bb1632F483de7D45E**
+![BitCoin Address](https://github.com/cybernationstate/cybernationstate/blob/main/donations/BitCoin_Address_bc1qjc8fy8v88t3xg8d9krrleutw5ncq65s6crrf56.png)
 
+![Ethereum Address](https://github.com/cybernationstate/cybernationstate/blob/main/donations/Ethereum_Address_0x4a1B11630F55b2986052ca0Bb1632F483de7D45E.png)
 <!--
 **cybernationstate/cybernationstate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
