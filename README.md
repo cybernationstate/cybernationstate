@@ -1,12 +1,6 @@
-## 🏁🤖 HELLO WORLD! 🤖🏁
-🤖 https://github.com/cybernationstate/AnimeStyle 🏁
-
-🤖 https://github.com/cybernationstate/AdLibita 🏁
-
-🤖 https://github.com/cybernationstate/FunTownUnderGround 🏁
-
-🤖 https://github.com/cybernationstate/ExtraCredit 🏁
-
+## 🛸🤖 HELLO WORLD! 🤖🛸
+🛸🤖 https://github.com/cybernationstate/MANIFEST 🤖🛸
+🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸🤖🛸
 
 <!--
 **cybernationstate/cybernationstate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
